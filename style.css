@@ -1,0 +1,100 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f4f6;
+  text-align: center;
+  padding: 50px 15px;
+  color: #1f2937;
+}
+
+h1 {
+  font-size: 36px;
+}
+
+.subtitle {
+  margin: 12px 0 25px;
+  color: #666;
+}
+
+.toggle {
+  margin-bottom: 35px;
+}
+
+.toggle button {
+  padding: 12px 25px;
+  border: 1px solid #2563eb;
+  cursor: pointer;
+  background: white;
+  color: #2563eb;
+  border-radius: 6px;
+}
+
+.toggle button.active {
+  background: #2563eb;
+  color: white;
+}
+
+.pricing {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.card {
+  background: white;
+  padding: 35px 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px #0001;
+  transition: transform .3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card h2 {
+  margin-bottom: 20px;
+}
+
+.price {
+  font-size: 30px;
+  color: #2563eb;
+  margin-bottom: 25px;
+}
+
+.price small {
+  font-size: 13px;
+}
+
+.card p {
+  margin: 15px 0;
+}
+
+.card button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.popular {
+  border: 2px solid #2563eb;
+}
+
+@media(max-width: 750px) {
+  .pricing {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+  }
+}

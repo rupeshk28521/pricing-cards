@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Plans</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Choose Your Plan</h1>
+  <p class="subtitle">Simple pricing for everyone</p>
+
+  <div class="toggle">
+    <button id="monthly" class="active"
+      onclick="changePlan('monthly')">Monthly</button>
+    <button id="yearly"
+      onclick="changePlan('yearly')">Yearly</button>
+  </div>
+
+  <div class="pricing">
+
+    <div class="card">
+      <h2>Basic</h2>
+      <h3 class="price" data-month="199" data-year="1990">
+        ₹199 <small>/month</small>
+      </h3>
+      <p>✔ 1 Website</p>
+      <p>✔ Basic Support</p>
+      <p>✔ 5 GB Storage</p>
+      <button>Get Started</button>
+    </div>
+
+    <div class="card popular">
+      <h2>Professional</h2>
+      <h3 class="price" data-month="499" data-year="4990">
+        ₹499 <small>/month</small>
+      </h3>
+      <p>✔ 5 Websites</p>
+      <p>✔ Priority Support</p>
+      <p>✔ 50 GB Storage</p>
+      <button>Get Started</button>
+    </div>
+
+    <div class="card">
+      <h2>Premium</h2>
+      <h3 class="price" data-month="999" data-year="9990">
+        ₹999 <small>/month</small>
+      </h3>
+      <p>✔ Unlimited Websites</p>
+      <p>✔ 24/7 Support</p>
+      <p>✔ 200 GB Storage</p>
+      <button>Get Started</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
